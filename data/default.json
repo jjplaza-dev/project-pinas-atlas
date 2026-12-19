@@ -1,0 +1,666 @@
+{
+ "title": "Island groups of the Philippines",
+ "description": "Each province grouped into Luzon, Visayas or Mindanao. Search a statistic above to replace this map.",
+ "year": null,
+ "unit": "",
+ "source": "Standard island-group classification (PSA)",
+ "sourceUrl": "https://psa.gov.ph",
+ "type": "categorical",
+ "colors": {
+  "categories": {
+   "Luzon": "#1F6F8B",
+   "Visayas": "#E8A200",
+   "Mindanao": "#B5483A"
+  }
+ },
+ "records": [
+  {
+   "id": "PH-SUR",
+   "name": "Surigao del Sur",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-TAR",
+   "name": "Tarlac",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-TAW",
+   "name": "Tawi-Tawi",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-ZMB",
+   "name": "Zambales",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ZAN",
+   "name": "Zamboanga del Norte",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-ZSI",
+   "name": "Zamboanga Sibugay",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-ABR",
+   "name": "Abra",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-AGN",
+   "name": "Agusan del Norte",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-AGS",
+   "name": "Agusan del Sur",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-AKL",
+   "name": "Aklan",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-ALB",
+   "name": "Albay",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ANT",
+   "name": "Antique",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-APA",
+   "name": "Apayao",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-AUR",
+   "name": "Aurora",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-BAN",
+   "name": "Bataan",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-BTN",
+   "name": "Batanes",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-BTG",
+   "name": "Batangas",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-BEN",
+   "name": "Benguet",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-BIL",
+   "name": "Biliran",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-BOH",
+   "name": "Bohol",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-BUK",
+   "name": "Bukidnon",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-BUL",
+   "name": "Bulacan",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CAG",
+   "name": "Cagayan",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CAN",
+   "name": "Camarines Norte",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CAS",
+   "name": "Camarines Sur",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CAM",
+   "name": "Camiguin",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-CAP",
+   "name": "Capiz",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-CAT",
+   "name": "Catanduanes",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CAV",
+   "name": "Cavite",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-CEB",
+   "name": "Cebu",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-COM",
+   "name": "Compostela Valley",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-DAV",
+   "name": "Davao del Norte",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-DAS",
+   "name": "Davao del Sur",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-DAO",
+   "name": "Davao Oriental",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-DIN",
+   "name": "Dinagat Islands",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-EAS",
+   "name": "Eastern Samar",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-GUI",
+   "name": "Guimaras",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-IFU",
+   "name": "Ifugao",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ILN",
+   "name": "Ilocos Norte",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ILS",
+   "name": "Ilocos Sur",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ILI",
+   "name": "Iloilo",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-ISA",
+   "name": "Isabela",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-KAL",
+   "name": "Kalinga",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-LUN",
+   "name": "La Union",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-LAG",
+   "name": "Laguna",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-LAN",
+   "name": "Lanao del Norte",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-LAS",
+   "name": "Lanao del Sur",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-LEY",
+   "name": "Leyte",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-MAG",
+   "name": "Maguindanao",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-MAD",
+   "name": "Marinduque",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-MAS",
+   "name": "Masbate",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-MNL",
+   "name": "Metropolitan Manila",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-MSC",
+   "name": "Misamis Occidental",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-MSR",
+   "name": "Misamis Oriental",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-MOU",
+   "name": "Mountain Province",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-NEC",
+   "name": "Negros Occidental",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-NER",
+   "name": "Negros Oriental",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-NCO",
+   "name": "Cotabato",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-NSA",
+   "name": "Northern Samar",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-NUE",
+   "name": "Nueva Ecija",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-NUV",
+   "name": "Nueva Vizcaya",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-MDC",
+   "name": "Mindoro Occidental",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-MDR",
+   "name": "Mindoro Oriental",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-PLW",
+   "name": "Palawan",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-PAM",
+   "name": "Pampanga",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-PAN",
+   "name": "Pangasinan",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-QUE",
+   "name": "Quezon",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-QUI",
+   "name": "Quirino",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-RIZ",
+   "name": "Rizal",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-ROM",
+   "name": "Romblon",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-WSA",
+   "name": "Samar",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-SAR",
+   "name": "Sarangani",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-SIG",
+   "name": "Siquijor",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-SOR",
+   "name": "Sorsogon",
+   "value": null,
+   "display": "Luzon",
+   "category": "Luzon",
+   "details": {}
+  },
+  {
+   "id": "PH-SCO",
+   "name": "South Cotabato",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-SLE",
+   "name": "Southern Leyte",
+   "value": null,
+   "display": "Visayas",
+   "category": "Visayas",
+   "details": {}
+  },
+  {
+   "id": "PH-SUK",
+   "name": "Sultan Kudarat",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-SLU",
+   "name": "Sulu",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-SUN",
+   "name": "Surigao del Norte",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-BAS",
+   "name": "Basilan",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  },
+  {
+   "id": "PH-ZAS",
+   "name": "Zamboanga del Sur",
+   "value": null,
+   "display": "Mindanao",
+   "category": "Mindanao",
+   "details": {}
+  }
+ ]
+}

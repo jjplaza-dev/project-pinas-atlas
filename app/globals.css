@@ -1,103 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 @import "tailwindcss";
-@import "tw-animate-css";
-@import "@fontsource-variable/atkinson-hyperlegible-next";
 
-/*
-  Design tokens.
-  Palette (named):
-    sea     #E3ECEF  pale water behind the land
-    land    #EDEEEA  neutral, un-colored province fill
-    border  #8F9BA1  province hairlines
-    ink     #14262E  text
-    focus   #0B6A88  focus ring / primary action
-  Light theme only: choropleth color scales are designed and checked on light
-  backgrounds, and a dark theme would need its own verified scales.
-*/
 :root {
-  color-scheme: light;
-
-  --sea: #e3ecef;
-  --land: #edeeea;
-  --map-border: #8f9ba1;
-  --ink: #14262e;
-  --focus: #0b6a88;
-
-  /* shadcn semantic tokens */
-  --background: var(--sea);
-  --foreground: var(--ink);
-  --card: #ffffff;
-  --card-foreground: var(--ink);
-  --popover: #ffffff;
-  --popover-foreground: var(--ink);
-  --primary: var(--focus);
-  --primary-foreground: #ffffff;
-  --secondary: #d3dfe4;
-  --secondary-foreground: var(--ink);
-  --muted: #d3dfe4;
-  --muted-foreground: #46606b; /* 5.4:1 on --sea */
-  --accent: #d3dfe4;
-  --accent-foreground: var(--ink);
-  --destructive: #b42318;
-  --border: #b9c7ce;
-  --input: #b9c7ce;
-  --ring: var(--focus);
-  --radius: 0.75rem;
+    --ink: #10303A;
+    --sea: #DCE6E9;
+    --paper: #F5F8F7;
+    --gold: #E8A200;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-
-  --font-sans: "Atkinson Hyperlegible Next Variable", ui-sans-serif, system-ui,
-    -apple-system, "Segoe UI", Roboto, sans-serif;
+body {
+    background: var(--sea);
+    color: var(--ink);
+    font-family: var(--font-b), system-ui, sans-serif;
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  html {
-    @apply font-sans;
-    -webkit-text-size-adjust: 100%;
-  }
-  body {
-    @apply bg-background text-foreground antialiased;
-  }
-}
-
-@layer components {
-  /*
-    Neutral province style. Hairline borders use a non-scaling stroke so they
-    stay thin at any zoom level. transform-box/origin are set now so the Phase 5
-    pop-in animation can scale each path around its own center.
-  */
-  .map-province {
-    fill: var(--land);
-    stroke: var(--map-border);
-    stroke-width: 0.75px;
-    stroke-linejoin: round;
-    vector-effect: non-scaling-stroke;
-    transform-box: fill-box;
-    transform-origin: center;
-  }
-}
+#pg path{stroke:#fff;stroke-width:var(--sw,.6);cursor:pointer;vector-effect:none}
+#pg path.sel{stroke:var(--gold);stroke-width:calc(var(--sw,.6)*3.5)}
+#pg .lbl{font-size:calc(11px*var(--fs,1));fill:#10303A;paint-order:stroke;stroke:#fff;stroke-width:calc(2px*var(--fs,1));text-anchor:middle;pointer-events:none;opacity:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
