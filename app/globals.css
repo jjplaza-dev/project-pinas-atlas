@@ -21,3 +21,9 @@ body {
 #pg path.sel{stroke:var(--gold);stroke-width:calc(var(--sw,.6)*3.5)}
 #pg .lbl{font-size:calc(11px*var(--fs,1));fill:#10303A;paint-order:stroke;stroke:#fff;stroke-width:calc(2px*var(--fs,1));text-anchor:middle;pointer-events:none;opacity:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+#pg path{stroke:var(--stroke,#fff);stroke-width:var(--sw,.6);cursor:pointer;outline:none}
+#pg path:hover{stroke:#E8A200;stroke-width:calc(var(--sw,.6)*2)}
+#pg path:focus-visible,#pg path.sel{stroke:#E8A200;stroke-width:calc(var(--sw,.6)*3.5)}
+#pg .lbl{font-size:calc(var(--fs,1)*1px);font-weight:600;fill:var(--lt,#10303A);paint-order:stroke;stroke:var(--stroke,#fff);stroke-width:calc(var(--fs,1)*3px);stroke-linejoin:round;text-anchor:middle;dominant-baseline:central;pointer-events:none;opacity:0;transition:opacity .2s}
+.na-sw{background:repeating-linear-gradient(45deg,#B8C2C5 0 2px,#E3E8E9 2px 5px)}
